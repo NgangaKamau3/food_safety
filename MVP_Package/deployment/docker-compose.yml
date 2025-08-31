@@ -1,0 +1,120 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    restart: always
+    env_file:
+      - ../.env
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./pg_backups:/pg_backups
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - grids_network
+
+  backend:
+    build: 
+      context: ../backend
+      dockerfile: Dockerfile
+    restart: always
+    env_file:
+      - ../.env
+    depends_on:
+      db:
+        condition: service_healthy
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py collectstatic --noinput &&
+             gunicorn hackamilli.wsgi:application --bind 0.0.0.0:8000 --workers 3"
+    volumes:
+      - ../backend:/app
+      - static_files:/app/static
+      - media_files:/app/media
+    networks:
+      - grids_network
+
+  frontend:
+    build: 
+      context: ../frontend
+      dockerfile: Dockerfile
+      args:
+        - REACT_APP_API_URL=https://grids.co.ke/api/
+    restart: always
+    env_file:
+      - ../.env
+    depends_on:
+      - backend
+    volumes:
+      - frontend_build:/app/build
+    networks:
+      - grids_network
+
+  nginx:
+    image: nginx:latest
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./certs:/etc/letsencrypt
+      - static_files:/var/www/static
+      - media_files:/var/www/media
+      - frontend_build:/var/www/frontend
+    depends_on:
+      - backend
+      - frontend
+    networks:
+      - grids_network
+
+  prometheus:
+    image: prom/prometheus
+    restart: always
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"
+    networks:
+      - grids_network
+
+  grafana:
+    image: grafana/grafana
+    restart: always
+    volumes:
+      - grafana_data:/var/lib/grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=${GRAFANA_PASSWORD:-admin}
+    depends_on:
+      - prometheus
+    networks:
+      - grids_network
+
+  backup:
+    image: postgres:15
+    volumes:
+      - ./pg_backups:/backups
+      - ./backup.sh:/backup.sh
+    depends_on:
+      - db
+    entrypoint: ["/bin/bash", "/backup.sh"]
+    restart: always
+    networks:
+      - grids_network
+
+volumes:
+  db_data:
+  static_files:
+  media_files:
+  frontend_build:
+  prometheus_data:
+  grafana_data:
+
+networks:
+  grids_network:

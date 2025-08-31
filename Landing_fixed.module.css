@@ -1,0 +1,861 @@
+/* Landing Page Styles */
+.landing {
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f5f9f7 0%, #e6f3ed 100%);
+  border-radius: 12px;
+  margin-bottom: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroImg {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0B8457;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 25px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.liveMealsCounter {
+  background-color: rgba(11, 132, 87, 0.1);
+  color: #0B8457;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.counterHighlight {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin: 0 5px;
+  color: #0B8457;
+}
+
+.ctaBtnLarge {
+  background-color: #0B8457;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(11, 132, 87, 0.2);
+  margin-bottom: 20px;
+}
+
+.ctaBtnLarge:hover {
+  background-color: #086944;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(11, 132, 87, 0.3);
+}
+
+.urgencyBanner {
+  background-color: #FFF3CD;
+  color: #856404;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  animation: pulse 2s infinite;
+}
+
+.highlight {
+  font-weight: 700;
+  color: #D63939;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
+
+/* Trust Badges */
+.trustBadges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.badge {
+  background-color: #f1f9f6;
+  color: #0B8457;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+/* Partner Logos */
+.partnerLogos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+  opacity: 0.7;
+}
+
+.partnerLogo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #666;
+}
+
+/* Why Section */
+.whySection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.sectionTitle {
+  grid-column: 1 / -1;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #0B8457;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.whyCard {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.whyCard:hover {
+  transform: translateY(-5px);
+}
+
+.whyIcon {
+  display: inline-flex;
+  width: 50px;
+  height: 50px;
+  background-color: #f1f9f6;
+  color: #0B8457;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Audience Section */
+.audienceSection {
+  margin-bottom: 50px;
+}
+
+.audienceCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.audienceCard {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.audienceCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.audienceIcon {
+  font-size: 2rem;
+  color: #0B8457;
+  margin-bottom: 15px;
+}
+
+.audienceCard h3 {
+  color: #0B8457;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.audienceCard p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.audienceMetric {
+  background-color: #f1f9f6;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.metricNumber {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0B8457;
+}
+
+.metricLabel {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.audienceCTA {
+  background-color: #0B8457;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.audienceCTA:hover {
+  background-color: #086944;
+  transform: scale(1.05);
+}
+
+.urgencyTag {
+  font-size: 0.85rem;
+  color: #D63939;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+/* Urgency Section */
+.urgencySection {
+  margin-bottom: 50px;
+}
+
+.urgencyAlert {
+  background-color: #FFF3CD;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.urgencyIcon {
+  font-size: 2rem;
+  color: #D63939;
+  margin-right: 15px;
+  animation: pulse 2s infinite;
+}
+
+.urgencyContent {
+  flex: 1;
+}
+
+.urgencyTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #D63939;
+  margin-bottom: 5px;
+}
+
+.urgencyText {
+  color: #856404;
+}
+
+.urgencyBtn {
+  background-color: #D63939;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.urgencyBtn:hover {
+  background-color: #c62828;
+  transform: scale(1.05);
+}
+
+.viewsCounter {
+  background-color: #f1f9f6;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.viewsIcon {
+  font-size: 1.5rem;
+  color: #0B8457;
+  margin-right: 15px;
+}
+
+.viewsText {
+  color: #0B8457;
+  font-weight: 500;
+}
+
+/* Impact Section */
+.impactSection {
+  margin-bottom: 50px;
+}
+
+.impactDashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.impactCard {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  text-align: center;
+}
+
+.impactIcon {
+  font-size: 2rem;
+  color: #0B8457;
+  margin-bottom: 10px;
+}
+
+.impactCounter {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0B8457;
+  margin-bottom: 5px;
+}
+
+.impactLabel {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.impactTrend {
+  font-size: 0.85rem;
+  color: #0B8457;
+  font-weight: 500;
+}
+
+.impactMap {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+}
+
+.mapTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0B8457;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mapPlaceholder {
+  height: 300px;
+  background-color: #f1f9f6;
+  border-radius: 8px;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.mapPin {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #0B8457;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pulse {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(11, 132, 87, 0.4);
+  position: absolute;
+  animation: pulsate 1.5s ease-out infinite;
+}
+
+@keyframes pulsate {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(3); opacity: 0; }
+}
+
+.activityTag {
+  position: absolute;
+  background: white;
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.mapLegend {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Testimonials */
+.testimonials {
+  margin-bottom: 50px;
+}
+
+.testimonialCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.testimonialCard {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+}
+
+.testimonialPhoto {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.testimonialImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.testimonialQuote {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.testimonialMetrics {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.testimonialMetric {
+  flex: 1;
+  background-color: #f1f9f6;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.testimonialAuthor {
+  color: #888;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+/* Story Section */
+.storySection {
+  margin-bottom: 50px;
+}
+
+.storyCard {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.storyImage {
+  height: 200px;
+  overflow: hidden;
+}
+
+.storyImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.storyContent {
+  padding: 25px;
+}
+
+.storyText {
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-size: 1.1rem;
+}
+
+.storyLocation {
+  color: #0B8457;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.communityStats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: center;
+}
+
+.communityStat {
+  flex: 1;
+  min-width: 200px;
+}
+
+.statNumber {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0B8457;
+}
+
+.statLabel {
+  color: #666;
+}
+
+/* How It Works */
+.howItWorks {
+  margin-bottom: 50px;
+}
+
+.howSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.howStep {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  text-align: center;
+  position: relative;
+}
+
+.stepNumber {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 30px;
+  background-color: #0B8457;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.howIcon {
+  font-size: 2rem;
+  color: #0B8457;
+  margin-bottom: 15px;
+}
+
+.stepTitle {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #0B8457;
+}
+
+.stepText {
+  color: #666;
+}
+
+/* Quick Start Section */
+.quickStartSection {
+  background: linear-gradient(135deg, #0B8457 0%, #086944 100%);
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.quickStartTitle {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.quickStartText {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.tryWithoutRegister {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quickViewBtn {
+  background-color: white;
+  color: #0B8457;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.quickViewBtn:hover {
+  background-color: #f1f1f1;
+  transform: scale(1.05);
+}
+
+.noSignupRequired {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Dashboard Preview */
+.dashboardPreview {
+  margin-bottom: 50px;
+}
+
+.dashboardImageContainer {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dashboardImg {
+  width: 100%;
+  display: block;
+}
+
+.dashboardOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.dashboardText {
+  margin-bottom: 15px;
+}
+
+.dashboardBtn {
+  background-color: #0B8457;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dashboardBtn:hover {
+  background-color: #086944;
+  transform: scale(1.05);
+}
+
+/* CTA Section */
+.ctaSection {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.shareSection {
+  margin-top: 20px;
+}
+
+.shareText {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.shareBtn {
+  background-color: #f1f9f6;
+  color: #0B8457;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.shareBtn:hover {
+  background-color: #e6f3ed;
+  transform: scale(1.05);
+}
+
+/* Floating CTA */
+.floatingCTA {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #0B8457;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 12px rgba(11, 132, 87, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.floatingCTA:hover {
+  background-color: #086944;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(11, 132, 87, 0.4);
+}
+
+.floatingIcon {
+  font-size: 1.2rem;
+}
+
+.floatingText {
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 30px 0;
+  border-top: 1px solid #eee;
+}
+
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.footerLink {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footerLink:hover {
+  color: #0B8457;
+}
+
+.footerText {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 1.8rem;
+  }
+  
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+  
+  .trustBadges {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .impactDashboard,
+  .testimonialCards,
+  .howSteps {
+    grid-template-columns: 1fr;
+  }
+  
+  .ctaBtnLarge {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+  
+  .quickStartTitle {
+    font-size: 1.5rem;
+  }
+}

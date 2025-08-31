@@ -1,0 +1,12 @@
+[
+  {"id": 1, "restaurant_id": 1, "ngo_id": 1, "meals_saved": 120, "city": "Nairobi", "pickup_time": "2025-08-30T10:00:00", "delivery_partner": "Boda Rider 1"},
+  {"id": 2, "restaurant_id": 2, "ngo_id": 2, "meals_saved": 80, "city": "Mombasa", "pickup_time": "2025-08-30T11:00:00", "delivery_partner": "Boda Rider 2"},
+  {"id": 3, "restaurant_id": 3, "ngo_id": 1, "meals_saved": 60, "city": "Kisumu", "pickup_time": "2025-08-30T12:00:00", "delivery_partner": "Boda Rider 3"},
+  {"id": 4, "restaurant_id": 1, "ngo_id": 2, "meals_saved": 100, "city": "Nairobi", "pickup_time": "2025-08-29T09:00:00", "delivery_partner": "Boda Rider 4"},
+  {"id": 5, "restaurant_id": 2, "ngo_id": 1, "meals_saved": 90, "city": "Mombasa", "pickup_time": "2025-08-29T13:00:00", "delivery_partner": "Boda Rider 5"},
+  {"id": 6, "restaurant_id": 3, "ngo_id": 2, "meals_saved": 70, "city": "Kisumu", "pickup_time": "2025-08-29T14:00:00", "delivery_partner": "Boda Rider 6"},
+  {"id": 7, "restaurant_id": 1, "ngo_id": 1, "meals_saved": 110, "city": "Nairobi", "pickup_time": "2025-08-28T10:00:00", "delivery_partner": "Boda Rider 7"},
+  {"id": 8, "restaurant_id": 2, "ngo_id": 2, "meals_saved": 85, "city": "Mombasa", "pickup_time": "2025-08-28T11:00:00", "delivery_partner": "Boda Rider 8"},
+  {"id": 9, "restaurant_id": 3, "ngo_id": 1, "meals_saved": 65, "city": "Kisumu", "pickup_time": "2025-08-28T12:00:00", "delivery_partner": "Boda Rider 9"},
+  {"id": 10, "restaurant_id": 1, "ngo_id": 2, "meals_saved": 95, "city": "Nairobi", "pickup_time": "2025-08-27T09:00:00", "delivery_partner": "Boda Rider 10"}
+]

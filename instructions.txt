@@ -1,0 +1,125 @@
+
+# Hackathon MVP Development Instructions (Kenya Context)
+
+## Prompt 1: Project Context Enhancement
+You are designing a production-level web platform for Kenya that connects restaurants with NGOs and community organizations to redistribute surplus food. 
+Enhance the idea with Kenya-specific considerations:
+- Reliable low-bandwidth support (important in Kenya).
+- Support for M-Pesa integration for optional donations/logistics funding.
+- Geo-mapping features (Google Maps/OpenStreetMap for Nairobi, Mombasa, Kisumu).
+- Multilingual support (English, Kiswahili, Sheng).
+- Compliance with Kenya's Food Donation Guidelines and local public health standards.
+Deliver a refined project description adapted to Kenya.
+
+---
+
+## Prompt 2: System Architecture Specification
+Generate a complete system architecture for the platform with:
+- Frontend: Mobile-first web app (React.js) with simple offline capabilities (service workers).
+- Backend: Django REST API with PostgreSQL.
+- Hosting: Firebase/AWS with CDNs optimized for East Africa.
+- Authentication: JWT + OAuth with phone number (Kenyan carriers) and email verification.
+- Payment Gateway: Safaricom Daraja API (for M-Pesa).
+
+---
+
+## Prompt 3: Core Features for Kenya
+Expand the feature list to include:
+- Restaurant Portal: Bulk upload for large restaurant chains, badge system for CSR impact.
+- NGO Portal: Real-time alerts via SMS/WhatsApp.
+- Admin Dashboard: Exportable CSR reports in PDF/Excel for partners.
+- Logistics: Volunteer/delivery partner coordination system with fuel compensation via M-Pesa.
+- Transparency: Public dashboard showing meals saved in Nairobi, Kisumu, Mombasa.
+
+---
+
+## Prompt 4: Data Flow Adaptation
+Design a data flow tailored for Kenya:
+1. Restaurant submits listing (with expiry window).
+2. System geotags listing.
+3. NGO/Community org receives alert (push notification + SMS).
+4. NGO reserves and confirms pickup.
+5. Pickup logged (option to request boda boda/delivery partner).
+6. Transaction logged for NGO/CSR records.
+
+---
+
+## Prompt 5: Impact Metrics for Hackathon Judges
+Generate impact measurement framework with Kenya-relevant indicators:
+- Meals saved per day in Nairobi.
+- CO₂ emissions avoided (kg).
+- Restaurants onboarded in major cities.
+- NGOs participating per county.
+- Community volunteers engaged (boda riders, youth groups).
+
+---
+
+## Prompt 6: Future Enhancements (Kenya Roadmap)
+Suggest realistic short- and long-term roadmap:
+- Short term: AI-powered matching, SMS chatbot (USSD support).
+- Medium term: Partnerships with delivery apps (Bolt, Glovo, Uber Eats).
+- Long term: Expand to East Africa (Uganda, Tanzania), blockchain verification for transparency.
+
+---
+
+## Prompt 7: MVP Development Plan
+Generate an MVP plan for presentation that includes:
+- Wireframes of restaurant & NGO portals.
+- Working demo with core flow: restaurant posts → NGO claims → pickup logged.
+- Pre-populated demo data (3 restaurants, 2 NGOs, 10 pickups).
+- Metrics dashboard mockup with "meals saved".
+
+---
+
+## Prompt 8: Marketing-Focused Landing Page Implementation
+The marketing-focused landing page has been implemented with the following components:
+
+### Files Created:
+- `Landing_fixed.js` - React component file
+- `Landing_fixed.module.css` - CSS module file
+
+### Key Marketing Elements Implemented:
+1. **Hero Section:**
+   - Headline: "Turn Food Waste into Hope - Connect. Share. Feed Communities Across Kenya"
+   - Live meal counter showing impact
+   - Strong CTA: "Start Saving Food Today"
+   - Urgency banner showing available donations
+
+2. **Trust Elements:**
+   - Trust badges with certification information
+   - Partner logos section (Java House, Artcaffe, Naivas, KFC Kenya, Feed Kenya)
+   - Testimonials from different user types
+
+3. **Audience-Specific Paths:**
+   - Separate sections for Restaurants, NGOs/Charities, Volunteers, and Donors
+   - Each with custom metrics, value propositions, and CTAs
+   - Urgency tags on each path
+
+4. **Impact Visualization:**
+   - Live metrics dashboard showing meals saved, food rescued, and NGOs supported
+   - Interactive map showing active donations across Kenya
+   - Success stories with quantifiable metrics
+
+5. **Conversion Elements:**
+   - Multiple strategically placed CTAs
+   - Urgency indicators (expiring meals, live viewers)
+   - Social proof elements (user count, testimonials)
+   - Floating CTA button for persistent visibility
+
+### Installation Instructions:
+1. Copy the `Landing_fixed.js` and `Landing_fixed.module.css` files to your project
+2. Rename to match your project's convention (e.g., `Landing.js` and `Landing.module.css`)
+3. Update the import path in `Landing.js` to point to the correct CSS file location
+4. Import and use the component in your main application with:
+   ```jsx
+   import { Landing } from './path/to/Landing';
+   
+   // In your route or component
+   <Landing onStart={() => navigateToSignup()} />
+   ```
+
+### Customization:
+- Replace placeholder images with real content
+- Update metrics with actual platform data
+- Customize partner logos and testimonials
+- Adjust colors in CSS to match your brand

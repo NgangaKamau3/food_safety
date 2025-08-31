@@ -1,0 +1,78 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #009e60 60%, #ffb300 100%);
+  padding: 12px 24px;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+  color: #fff;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.logo img {
+  height: 36px;
+  margin-right: 10px;
+}
+.navlinks {
+  display: flex;
+  gap: 24px;
+}
+.navlink {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+.navlink.active, .navlink:hover {
+  background: rgba(255,255,255,0.15);
+}
+.profile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.profileIcon {
+  font-size: 1.7rem;
+  margin-left: 10px;
+}
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: #fff;
+  color: #333;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  min-width: 160px;
+  z-index: 10;
+  font-size: 1rem;
+}
+.dropdownItem {
+  padding: 12px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+.dropdownItem:last-child {
+  border-bottom: none;
+}
+.dropdownItem:hover {
+  background: #f7f7f7;
+}
+.languageSwitch {
+  margin-top: 8px;
+  padding: 8px 16px;
+  background: #009e60;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
